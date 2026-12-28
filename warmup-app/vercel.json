@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "warmup-app": {
+      "root": "warmup-app",
+      "framework": "nextjs"
+    },
+    "clerk-nextjs": {
+      "root": "warmup-app/clerk-nextjs",
+      "framework": "nextjs"
+    }
+  },
+  "rewrites": []
+}
