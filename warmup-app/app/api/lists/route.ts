@@ -1,10 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
-   const { PrismaClient } = require('@prisma/client') as {
-     PrismaClient: new () => any;
-   };
-   import { auth } from '@clerk/nextjs/server';
-
-   const prisma = new PrismaClient();
+import { auth } from '@clerk/nextjs/server';
+import { prisma } from '@/lib/prisma';
 
    export async function GET(request: NextRequest) {
      try {
