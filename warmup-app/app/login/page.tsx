@@ -6,14 +6,14 @@ function Brand() {
       <span className="flex size-10 items-center justify-center rounded-xl bg-emerald-400 text-lg font-black text-slate-950">
         W
       </span>
-      <span className="text-xl font-bold tracking-tight text-slate-950">WarmUp</span>
+      <span className="text-xl font-bold tracking-tight text-slate-950">To-do-daily</span>
     </div>
   );
 }
 
 export default function LoginPage() {
   return (
-    <main className="relative isolate min-h-[calc(100svh-4rem)] overflow-hidden bg-[#f5f7f4] text-slate-950">
+    <main className="relative isolate min-h-screen overflow-hidden bg-[#f5f7f4] text-slate-950">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -left-32 top-20 size-96 rounded-full bg-emerald-200/40 blur-3xl"
@@ -23,7 +23,7 @@ export default function LoginPage() {
         className="pointer-events-none absolute -bottom-40 right-0 size-[30rem] rounded-full bg-amber-100/70 blur-3xl"
       />
 
-      <div className="relative mx-auto grid min-h-[calc(100svh-4rem)] max-w-7xl items-center gap-10 px-5 py-10 sm:px-8 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16 lg:px-12">
+      <div className="relative mx-auto grid min-h-screen max-w-7xl items-center gap-10 px-5 py-10 sm:px-8 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16 lg:px-12">
         <section className="hidden min-h-[34rem] flex-col justify-between rounded-[2rem] bg-slate-950 p-10 text-white shadow-2xl shadow-slate-900/10 lg:flex xl:p-14">
           <Brand />
 
