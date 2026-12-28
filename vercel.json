@@ -10,5 +10,12 @@
       "framework": "nextjs"
     }
   },
-  "rewrites": []
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "warmup-app"
+      }
+    }
+  ]
 }
