@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'WarmUp — Your tasks',
+  title: 'to-do-daily — Your tasks',
   description: 'A calm, simple workspace for your personal tasks.',
 }
 

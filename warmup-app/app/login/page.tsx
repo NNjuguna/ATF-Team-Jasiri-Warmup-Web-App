@@ -4,9 +4,9 @@ function Brand() {
   return (
     <div className="flex items-center gap-3">
       <span className="flex size-10 items-center justify-center rounded-xl bg-emerald-400 text-lg font-black text-slate-950">
-        W
+        TD
       </span>
-      <span className="text-xl font-bold tracking-tight text-slate-950">To-do-daily</span>
+      <span className="text-xl font-bold tracking-tight text-slate-950">to-do-daily</span>
     </div>
   );
 }
@@ -68,7 +68,7 @@ export default function LoginPage() {
               Welcome back
             </p>
             <h2 className="mt-2 text-3xl font-semibold tracking-tight text-slate-950 sm:text-4xl">
-              Sign in to WarmUp
+              Sign in to to-do-daily
             </h2>
             <p className="mt-3 leading-6 text-slate-600">
               Pick up where you left off and get ready for what is next.

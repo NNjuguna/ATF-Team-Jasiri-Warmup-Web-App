@@ -341,10 +341,10 @@ export default function TaskWorkspace() {
         <aside className="hidden w-[258px] shrink-0 flex-col border-r border-[#eceee9] bg-[#fbfcfa] px-4 py-5 md:flex">
           <div className="flex items-center gap-3 px-2">
             <span className="flex size-9 items-center justify-center rounded-xl bg-emerald-400 text-sm font-black text-slate-950">
-              W
+              TD
             </span>
             <div>
-              <p className="text-sm font-semibold tracking-tight">WarmUp</p>
+              <p className="text-sm font-semibold tracking-tight">to-do-daily</p>
               <p className="text-[11px] text-slate-400">Personal workspace</p>
             </div>
           </div>
@@ -483,10 +483,10 @@ export default function TaskWorkspace() {
         <main className="min-w-0 flex-1">
           <header className="flex h-[68px] items-center border-b border-[#eceee9] px-5 sm:px-8">
             <div className="flex items-center gap-3 md:hidden">
-              <span className="flex size-8 items-center justify-center rounded-lg bg-emerald-400 text-xs font-black text-slate-950">
-                W
+              <span className="flex size-8 items-center justify-center rounded-lg bg-emerald-400 text-[9px] font-black text-slate-950">
+                TD
               </span>
-              <span className="text-sm font-semibold">WarmUp</span>
+              <span className="text-sm font-semibold">to-do-daily</span>
             </div>
             <p className="hidden text-sm text-slate-400 md:block">
               Workspace <span className="px-2 text-slate-300">/</span>
